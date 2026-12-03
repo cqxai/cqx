@@ -9,3 +9,6 @@ npm/dist/
 # Task worktrees and Python build-tool bytecode.
 /.worktrees/
 __pycache__/
+
+# Wrangler/Miniflare local cache and state (holds machine request metadata); never committed.
+.wrangler/
